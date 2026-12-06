@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🔐 GenAI Powered Ethical Hacking Toolkit Using LLM(Large Language Model)
 
 An AI-Powered Ethical Hacking Toolkit that integrates classic penetration testing tools (Nmap, theHarvester, Subdomain Enumeration, SQL Injection) with Google Gemini AI for automated analysis and report generation.
@@ -126,3 +127,7 @@ The author is not responsible for misuse of this software.
 📜 License
 
 MIT License © 2025 Gowtham MG
+=======
+# Generative-AI-for-ethical-hacking-and-penetration-testing
+Generative AI for ethical hacking and penetration testing
+>>>>>>> acd9b9575466b274eb47aedc1f6f2f322b08b802
