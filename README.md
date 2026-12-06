@@ -1,4 +1,4 @@
-# 🔐 GenAI Powered Ethical Hacking Toolkit Using AI
+# 🔐 Generative AI for ethical hacking and penetration testing
 
 **Developed by: Shreyas DK**
 
