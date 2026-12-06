@@ -145,8 +145,5 @@ python app.py
 
 This toolkit is developed strictly for educational purposes and authorized security testing. Use it only against systems you own or have explicit permission to assess. Unauthorized testing is prohibited.
 
-## 📜 License
-
-MIT License
 
 **Developed by Shreyas DK**
